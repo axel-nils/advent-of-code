@@ -57,11 +57,11 @@ def solve_part_two(file):
         for y, x in accessible:
             diagram[y][x] = "x"
             removed += 1
-        # print(len(accessible))
 
     print(f"Total removed: {removed}")
 
 
 if __name__ == "__main__":
-    solve_part_one("day4.txt")
-    solve_part_two("day4.txt")
+    file = "day4.txt"
+    solve_part_one(file)
+    solve_part_two(file)

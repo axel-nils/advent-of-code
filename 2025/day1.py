@@ -9,7 +9,7 @@ def solve_part_one(file):
         position = (position + direction * amount) % 100
         if position == 0:
             zeroes += 1
-    print(zeroes)
+    print(f"Password {zeroes}")
 
 
 def solve_part_two(file):
@@ -34,9 +34,10 @@ def solve_part_two(file):
         position = (position + direction * amount) % 100
         if position == 0:
             zeroes += 1
-    print(zeroes + passed_zeroes)
+    print(f"Password {zeroes + passed_zeroes}")
 
 
 if __name__ == "__main__":
-    solve_part_one("1.txt")
-    solve_part_two("1.txt")
+    file = "day1.txt"
+    solve_part_one(file)
+    solve_part_two(file)

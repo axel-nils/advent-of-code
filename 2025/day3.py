@@ -9,11 +9,9 @@ def solve_part_one(file):
         i = s.index(m)
         if i == len(s) - 1:  # max is last
             n = max(s[:i])
-            print(n, m)
             total_joltage += int(n + m)
         else:
             n = max(s[i + 1 :])
-            print(m, n)
             total_joltage += int(m + n)
 
     print(f"Total sum: {total_joltage}")
@@ -55,5 +53,6 @@ def solve_part_two(file):
 
 
 if __name__ == "__main__":
-    solve_part_one("day3.txt")
-    solve_part_two("day3.txt")
+    file = "day3.txt"
+    solve_part_one(file)
+    solve_part_two(file)

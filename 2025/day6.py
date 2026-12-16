@@ -38,5 +38,6 @@ def solve_part_two(file):
 
 
 if __name__ == "__main__":
-    solve_part_one("day6.txt")
-    solve_part_two("day6.txt")
+    file = "day6.txt"
+    solve_part_one(file)
+    solve_part_two(file)

@@ -40,7 +40,7 @@ def is_fresh(fresh, id):
 def solve_part_one(file):
     fresh, available = parse_input(file)
     fresh = merge_ranges(fresh)
-    fresh_ingredients = sum([is_fresh(fresh, id) for id in available])
+    fresh_ingredients = sum([is_fresh(fresh, file_id) for file_id in available])
 
     print(f"Fresh ingredient IDs: {fresh_ingredients}")
 
@@ -54,5 +54,6 @@ def solve_part_two(file):
 
 
 if __name__ == "__main__":
-    solve_part_one("day5.txt")
-    solve_part_two("day5.txt")
+    file = "day5.txt"
+    solve_part_one(file)
+    solve_part_two(file)
